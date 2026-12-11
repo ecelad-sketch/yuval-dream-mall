@@ -1,0 +1,18 @@
+{
+  "name": "יובל: קניון החלומות",
+  "short_name": "יובל",
+  "description": "משחק הלבשה בקניון חלומי: מתלבשים, מתחרים מול השופטות ועולים קומות",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFD6EE",
+  "theme_color": "#FF8AD0",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

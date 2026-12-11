@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFB3E1"/><stop offset=".55" stop-color="#FF7CC8"/><stop offset="1" stop-color="#A98BFF"/></linearGradient>
+<linearGradient id="bag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFE3F4"/></linearGradient>
+<radialGradient id="gl" cx=".3" cy=".2" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<linearGradient id="hr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF7AB8"/><stop offset="1" stop-color="#E02E92"/></linearGradient>
+<path id="sp" d="M0-1 .28-.28 1 0 .28.28 0 1-.28.28-1 0-.28-.28Z"/>
+</defs>
+<rect width="512" height="512" rx="0" fill="url(#bg)"/>
+<rect width="512" height="512" rx="0" fill="url(#gl)"/>
+<g opacity=".35" fill="#fff"><circle cx="90" cy="420" r="26"/><circle cx="430" cy="110" r="18"/><circle cx="60" cy="150" r="10"/></g>
+<!-- handles -->
+<path d="M196 214c0-64 28-96 60-96s60 32 60 96" fill="none" stroke="#fff" stroke-width="20" stroke-linecap="round"/>
+<path d="M196 214c0-64 28-96 60-96s60 32 60 96" fill="none" stroke="#D94BA7" stroke-opacity=".25" stroke-width="20" stroke-linecap="round" transform="translate(0 4)"/>
+<!-- bag -->
+<path d="M136 206h240l22 190a28 28 0 0 1-28 31H142a28 28 0 0 1-28-31z" fill="#B0287A" opacity=".25" transform="translate(0 10)"/>
+<path d="M136 206h240l22 190a28 28 0 0 1-28 31H142a28 28 0 0 1-28-31z" fill="url(#bag)"/>
+<path d="M150 218h98c-30 30-70 52-112 60z" fill="#fff" opacity=".7"/>
+<!-- heart -->
+<path d="M256 392c-62-40-86-78-86-108 0-26 19-44 42-44 17 0 34 10 44 26 10-16 27-26 44-26 23 0 42 18 42 44 0 30-24 68-86 108z" transform="translate(0 -8) rotate(0 256 330)" fill="url(#hr)"/>
+<path d="M200 270c6-10 16-15 27-14" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="10" stroke-linecap="round"/>
+<!-- bow -->
+<g transform="translate(256 214)"><path d="M0 0C-34-34-66-26-60 4-54 30-20 20 0 0Z" fill="#FF5FB3"/><path d="M0 0C34-34 66-26 60 4 54 30 20 20 0 0Z" fill="#FF5FB3"/><circle r="13" fill="#FF3C9E"/><circle cx="-4" cy="-4" r="4" fill="#fff" opacity=".8"/></g>
+<!-- sparkles -->
+<use href="#sp" transform="translate(402 150) scale(36)" fill="#FFF3B0"/>
+<use href="#sp" transform="translate(112 118) scale(24)" fill="#fff"/>
+<use href="#sp" transform="translate(430 330) scale(20)" fill="#fff"/>
+<use href="#sp" transform="translate(88 330) scale(16)" fill="#FFF3B0"/>
+</svg>
